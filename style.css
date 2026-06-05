@@ -1,0 +1,306 @@
+:root {
+    --primary-color: #1992d4;
+    --background-color: #e1e8f0;
+    --side-color: #f0b429;
+}
+
+
+body,
+html {
+    height: 100%;
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+.header {
+    background-color: white;
+}
+
+.sidebar {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.content {
+    background-color: var(--background-color);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* GRID */
+
+body {
+    display: grid;
+    grid-template: 1fr 4fr / 1fr 4fr;
+}
+
+.header {
+    grid-column: 2 / 3;
+}
+
+.sidebar {
+    grid-row: 1 / 3;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 20px;
+    font-size: 16px;
+    padding: 15px;
+    gap: 16px;
+    justify-items: start;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-left: 5px;
+}
+
+.logo-container img {
+    width: 30px;
+    height: 30px;
+}
+
+.logo-container p {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav,
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0;
+}
+
+.nav div,
+.menu div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.nav > div:hover,
+.menu > div:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateX(4px);
+}
+
+.nav img,
+.menu img {
+    height: 20px;
+    width: 20px;
+}
+
+.top {
+    display: grid;
+    align-items: center;
+    gap: 50px;
+    grid-template-columns: 2fr 1fr;
+    margin: 0px 10px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.top .left,
+.top .right {
+    display: flex;
+    gap: 20px;
+    margin: 0 20px
+}
+
+#search {
+    width: 20px;
+    height: 20px;
+}
+
+#searchbar {
+    background-color: var(--background-color);
+    border: none;
+    border-radius: 20px;
+    padding: 5px;
+}
+
+.header .left {
+    align-items: center;
+}
+
+.right .profile {
+    width: 35px;
+    height: 35px;
+    border-radius: 50px;
+}
+
+.notification {
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+    transition: 0.2 ease;
+}
+
+.notification:hover {
+    transform: translateY(-5px);
+}
+
+.top .right {
+    align-items: center;
+    justify-content: end;
+}
+
+#profile {
+    width: 55px;
+    height: 55px;
+    border-radius: 100%;
+}
+
+#searchbar {
+    flex: 1;
+    height: 20px;
+}
+
+.bottom {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-bottom: 10px;
+}
+
+.bottom .left {
+    display: flex;
+    padding: 2px 26px;
+    gap: 20px;
+}
+
+.bottom .right {
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+    align-items: center;
+    padding-right: 40px;
+}
+
+.right button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.right button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.greeting {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.greeting p {
+    margin: 0;
+}
+
+.greeting .small {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.greeting .large {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 2.5fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    padding: 16px;
+    padding-bottom: 30px;
+    gap: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.trendings {
+    grid-column: 2;
+}
+
+.cards > div {
+    display: grid;
+    background-color: white;
+    height: 200px;
+    padding: 16px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    border-left: 10px solid var(--side-color);
+    gap: 10px;
+    grid-template-rows: 1fr 1fr;
+}
+
+.text > .small {
+    font-size: 17px;
+    color: gray;
+}
+
+.title {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.text p {
+    margin: 10px;;
+}
+
+.projects {
+    grid-column: 1;
+    grid-row: 1/3;
+}
+
+.announcements {
+    grid-column: 2;
+}
+
+.action img {
+    width: 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.action {
+    grid-row: 2/3;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+
+.action > img:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+
+
+
+
+
+
